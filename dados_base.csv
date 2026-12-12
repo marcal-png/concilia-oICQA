@@ -1,0 +1,17 @@
+data,representante,id,tipo,turno,hora,site,percentual_conciliado,sla,total_tarefas,near,lost_falso,lost_confirmado,tempo_medio_tarefa_min,acuracia_pct,reaberturas,meta_produtividade
+2026-12-01,brunoalves,9101001,CCO,manha,08:00,BRSP26,68.40,OK,285,62,133,90,4.2,98.7,3,260
+2026-12-01,camilarocha,9101002,CCO,manha,09:00,BRSP26,61.75,OK,194,38,82,74,5.1,97.9,5,210
+2026-12-01,diegomartins,9101003,CCO,tarde,14:00,BRSP26,55.20,OK,326,71,109,146,4.8,96.8,9,300
+2026-12-01,fernandasilva,9101004,CCO,tarde,15:00,BRSP26,49.80,OK,412,96,109,207,4.5,95.2,14,350
+2026-12-01,gabriellima,9101005,CCO,noite,20:00,BRSP26,44.10,OK,250,47,63,140,5.7,94.5,17,240
+2026-12-01,helenacosta,9101006,CCO,noite,21:00,BRSP26,39.55,OK,178,29,41,108,6.3,93.4,22,200
+2026-12-01,igorbarbosa,9101007,CCO,manha,10:00,BRSP26,34.90,OK,145,22,29,94,6.8,92.1,26,180
+2026-12-01,julianafreitas,9101008,CCO,tarde,16:00,BRSP26,28.75,OK,96,13,15,68,7.4,90.8,31,150
+2026-12-01,lucasramos,9101009,SA,manha,08:00,BRSP26,36.60,NOK,164,42,18,104,6.1,94.1,18,180
+2026-12-01,marianapereira,9101010,SA,manha,09:00,BRSP26,31.45,NOK,218,58,21,139,5.6,95.0,13,220
+2026-12-01,nicolasouza,9101011,SA,tarde,14:00,BRSP26,27.80,NOK,301,78,31,192,5.0,96.2,8,280
+2026-12-01,patriciamelo,9101012,SA,tarde,15:00,BRSP26,24.15,NOK,126,26,12,88,7.0,91.7,24,160
+2026-12-01,rafaelcastro,9101013,SA,noite,20:00,BRSP26,20.30,NOK,187,39,19,129,6.5,92.8,20,190
+2026-12-01,sabrinagomes,9101014,SA,noite,21:00,BRSP26,16.90,NOK,93,17,8,68,7.8,89.9,35,140
+2026-12-01,thiagooliveira,9101015,SA,manha,10:00,BRSP26,13.25,NOK,72,11,5,56,8.2,88.6,40,130
+2026-12-01,valentinanunes,9101016,SA,tarde,16:00,BRSP26,9.80,NOK,51,6,3,42,9.1,86.9,48,120
